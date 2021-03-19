@@ -8,7 +8,7 @@ The first thing I did was draw out a very simple level shape with where I wanted
 
 After the enemy was working and able to walk back and forth, I started working on a health bar and health in general. I made it so that if you walked into one of the enemies it would take a section of health, I then made some of the water pools into lava that if you fall into them it would also deal damage.  
 
-![](https://cdn.discordapp.com/attachments/612849777696309248/822464147567673364/end_level_main_camera.png)
+![](https://media.discordapp.net/attachments/612849777696309248/822464123949678605/healthbar.png)
 
 I worked on the cameras next, I originally had six cameras but some of the feedback said that the cameras changed too much and that they didn’t give enough information at times. I made it so that at the start it shows you the entire level, as you get to each of the three sections containing a soul it will zoom in to show just that area, when you move onto the next area the camera will change its view to that area. 
 
