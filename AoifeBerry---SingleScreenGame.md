@@ -25,7 +25,7 @@ I added a menu and a pause button as well to make it easier to restart or quit t
 Assets used: 
 [ background music - Small Adventurers (music loop) by ShadyDave.  (Found on freesound.org) ](https://freesound.org/people/ShadyDave/sounds/471510/)
 
-[Small grim reaper main character-](https://www.hiclipart.com/free-transparent-background-png-clipart-dflkn )
+[Small grim reaper main character- found on hiclipart.com](https://www.hiclipart.com/free-transparent-background-png-clipart-dflkn )
 
 Other art was made in photoshop. 
 	 
