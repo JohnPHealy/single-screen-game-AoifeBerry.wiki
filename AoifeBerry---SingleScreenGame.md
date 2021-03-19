@@ -4,9 +4,15 @@ For this assignment I decided to make a side-scrolling platformer, I went with a
 
 The first thing I did was draw out a very simple level shape with where I wanted the main cameras to focus and where you would start and finish the level. After that I went into the unity file and placed down the Whitebox world. My next step was to get the basics working. I got the character to move and jump around, then implemented the elevator and the water. Making it so that the elevator was a waterfall. My next step was to make an enemy, I had a few ideas, but I settled on the scorpion as I felt it fit with the theme. I didn’t want them to be killable, so you had to focus more on dodging than fighting back.	
 
+![](https://cdn.discordapp.com/attachments/612849777696309248/822464131051421726/enemy.png)
+
 After the enemy was working and able to walk back and forth, I started working on a health bar and health in general. I made it so that if you walked into one of the enemies it would take a section of health, I then made some of the water pools into lava that if you fall into them it would also deal damage.  
 
+![](https://cdn.discordapp.com/attachments/612849777696309248/822464147567673364/end_level_main_camera.png)
+
 I worked on the cameras next, I originally had six cameras but some of the feedback said that the cameras changed too much and that they didn’t give enough information at times. I made it so that at the start it shows you the entire level, as you get to each of the three sections containing a soul it will zoom in to show just that area, when you move onto the next area the camera will change its view to that area. 
+
+![](https://cdn.discordapp.com/attachments/612849777696309248/822464147567673364/end_level_main_camera.png)
 
 My next step was to make a pickup, which I changed into a soul. I set it up that when you walked into the soul, it would add points to a hidden variable, you needed to collect three souls and then walk into the blue fire at the end to finish the level. If you walk into the fire without the souls, it will let you know what you need to do. As you pick them up an image will appear on the right of the screen letting you know that you have it. 
 
