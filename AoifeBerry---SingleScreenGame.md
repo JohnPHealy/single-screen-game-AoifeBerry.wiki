@@ -23,6 +23,7 @@ I changed a few things after the playtest session that we had. A few people said
 I added a menu and a pause button as well to make it easier to restart or quit the level. When you complete the game, you can restart or quit as well. the last things I added to the game were the images, sprites, and the background song. All the background art and the tile art are mine. The only things that aren’t mine are the player sprite and the background music. 
 
 Assets used: 
+
 [ background music - Small Adventurers (music loop) by ShadyDave.  (Found on freesound.org) ](https://freesound.org/people/ShadyDave/sounds/471510/)
 
 [Small grim reaper main character- found on hiclipart.com](https://www.hiclipart.com/free-transparent-background-png-clipart-dflkn )
