@@ -4,6 +4,8 @@ For this assignment I decided to make a side-scrolling platformer, I went with a
 
 The first thing I did was draw out a very simple level shape with where I wanted the main cameras to focus and where you would start and finish the level. After that I went into the unity file and placed down the Whitebox world. My next step was to get the basics working. I got the character to move and jump around, then implemented the elevator and the water. Making it so that the elevator was a waterfall. My next step was to make an enemy, I had a few ideas, but I settled on the scorpion as I felt it fit with the theme. I didn’t want them to be killable, so you had to focus more on dodging than fighting back.	
 
+![](https://media.discordapp.net/attachments/612849777696309248/822466053829165106/IMG_20210319_134603.jpg?width=720&height=440)
+
 ![](https://cdn.discordapp.com/attachments/612849777696309248/822464131051421726/enemy.png)
 
 After the enemy was working and able to walk back and forth, I started working on a health bar and health in general. I made it so that if you walked into one of the enemies it would take a section of health, I then made some of the water pools into lava that if you fall into them it would also deal damage.  
